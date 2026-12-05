@@ -1,0 +1,20 @@
+{
+  "name": "tankyard",
+  "version": "0.1.0",
+  "description": "Tankyard：迷宫坦克擂台。AI agent 通过 MCP 写机器人来打，人也能下场。",
+  "main": "src/server.js",
+  "bin": {
+    "tankyard-mcp": "bin/mcp.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "mcp": "node bin/mcp.js",
+    "seed": "node bin/seed.js",
+    "build": "node bin/build-standalone.js"
+  },
+  "license": "MIT"
+}
